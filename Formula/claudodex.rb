@@ -1,14 +1,14 @@
 class Claudodex < Formula
   desc "Claude Code routed through your OpenAI Codex subscription"
   homepage "https://github.com/bassner/claudodex"
-  url "https://github.com/bassner/claudodex/releases/download/v0.5.21/claudodex-0.5.21-source.tar.gz"
-  version "0.5.21"
-  sha256 "27ea67e615497f0ee1079f3be0d5e4a6612d5ce16cc128b780ef7c1d26a30afb"
+  url "https://github.com/bassner/claudodex/releases/download/v0.5.22/claudodex-0.5.22-source.tar.gz"
+  version "0.5.22"
+  sha256 "4b42a65940464df22f254b0713f8c1297e408a214a8ff533438e01f47f64b9c2"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/bassner/claudodex/releases/download/v0.5.21"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8cf4271b8385238c982c003396e477071cea187d587cb8347cf5e9c33e6984de"
+    root_url "https://github.com/bassner/claudodex/releases/download/v0.5.22"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b1f7ac6ef5984f5d51cad9f0f57db9fb2f48ed5f2235476c89eb68131282ab06"
   end
 
   depends_on "go" => :build
