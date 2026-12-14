@@ -1,6 +1,6 @@
 cask "openslideplayer" do
-  version "0.3.3"
-  sha256 "67a16dd8a72d078d180de4f6057dfac3c6f11744097d7510edc1680db31a746b"
+  version "0.4.0"
+  sha256 "1663d087216a55b343e6132ef9bcd118115af556b3f8fc02271c13336d80a66a"
 
   url "https://github.com/bassner/openslideplayer/releases/download/v#{version}/OpenSlidePlayer-#{version}-arm64.dmg"
   name "OpenSlidePlayer"
